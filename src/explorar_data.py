@@ -5,7 +5,7 @@ import pandas as pd
 
 
 # Rutas de los archivos
-RAIZ_PROYECTO = Path(__file__).resolve().parents[2]
+RAIZ_PROYECTO = Path(__file__).resolve().parents[1]
 
 ruta_entrada = (
     RAIZ_PROYECTO
