@@ -3,7 +3,7 @@
 Análisis exploratorio de datos sobre inundaciones y eventos
 relacionados en República Dominicana (2018-2025).
 
-Proyecto desarrollado como parte de Innovation Campus.
+Proyecto desarrollado como parte de Samsung Innovation Campus.
 
 ## Objetivo
 
